@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - To-Do Pro</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div style="max-width:400px;margin:80px auto;background:var(--card);padding:30px;border-radius:16px;border:1px solid var(--border)">
+  <h2 style="text-align:center">To-Do Pro 🔐</h2>
+  <p style="text-align:center;font-size:13px;opacity:.7;margin:10px 0 20px">Login to see your private tasks</p>
+  <div style="display:flex;gap:10px;margin-bottom:20px">
+    <button id="loginTab" class="active" style="flex:1;padding:10px;border-radius:10px;background:#6c5ce7;color:white;border:none;cursor:pointer" onclick="switchTab('login')">Login</button>
+    <button id="regTab" style="flex:1;padding:10px;border-radius:10px;border:1px solid #ddd;cursor:pointer" onclick="switchTab('register')">Register</button>
+  </div>
+  <div id="loginForm"><input id="loginEmail" style="width:100%;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #ddd" placeholder="Username"><input id="loginPass" style="width:100%;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #ddd" type="password" placeholder="Password"><button id="loginBtn" style="width:100%;padding:12px;background:#6c5ce7;color:white;border:none;border-radius:10px;margin-top:10px;cursor:pointer;font-weight:600">Login</button></div>
+  <div id="regForm" style="display:none"><input id="regName" style="width:100%;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #ddd" placeholder="Full Name"><input id="regEmail" style="width:100%;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #ddd" placeholder="Username"><input id="regPass" style="width:100%;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #ddd" type="password" placeholder="Password (min 6)"><button id="regBtn" style="width:100%;padding:12px;background:#6c5ce7;color:white;border:none;border-radius:10px;margin-top:10px;cursor:pointer;font-weight:600">Create Account</button></div>
+  <p id="msg" style="text-align:center;margin-top:15px;font-size:13px"></p>
+</div>
+<script src="auth.js"></script>
+</body>
+</html>

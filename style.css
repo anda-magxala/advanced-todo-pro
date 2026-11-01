@@ -1,0 +1,30 @@
+:root{ --bg:#f4f5fb; --card:#fff; --text:#1a1a2e; --accent:#6c5ce7; --border:#e6e6f0; }
+body.dark{ --bg:#12121a; --card:#1e1e2e; --text:#eee; --border:#2a2a40; }
+*{box-sizing:border-box; margin:0; padding:0; font-family:Inter,system-ui,sans-serif;}
+body{background:var(--bg); color:var(--text); display:flex; justify-content:center; padding:30px; transition:.3s;}
+.app{width:100%; max-width:750px;}
+header{display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;}
+.progress-wrap{margin-top:8px; display:flex; align-items:center; gap:10px;}
+.progress-bar{width:150px; height:8px; background:var(--border); border-radius:10px; overflow:hidden;}
+#progress{height:100%; width:0%; background:var(--accent); transition:.3s;}
+.card{background:var(--card); padding:20px; border-radius:16px; box-shadow:0 8px 20px rgba(0,0,0,.06); border:1px solid var(--border);}
+.form-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+.form-grid input, .form-grid select{padding:12px; border:1px solid var(--border); border-radius:10px; background:var(--bg); color:var(--text); outline:none;}
+#title{grid-column:1 / span 2;}
+#addBtn{grid-column:1 / span 2; background:var(--accent); color:white; border:none; border-radius:10px; padding:12px; cursor:pointer; font-weight:600;}
+#addBtn:hover{opacity:.9;}
+.controls{display:flex; gap:10px; margin:20px 0; flex-wrap:wrap;}
+.controls input, .controls select{padding:10px 12px; border-radius:10px; border:1px solid var(--border); background:var(--card); color:var(--text);}
+#todoList{list-style:none; display:flex; flex-direction:column; gap:10px;}
+.todo{background:var(--card); padding:14px 16px; border-radius:12px; border:1px solid var(--border); display:flex; justify-content:space-between; align-items:flex-start; cursor:grab;}
+.todo.dragging{opacity:.5;}
+.todo.done{opacity:.6;}
+.todo.done .t-title{text-decoration:line-through;}
+.t-left{display:flex; gap:12px; flex:1;}
+.t-left input{margin-top:4px;}
+.badge{font-size:11px; padding:3px 8px; border-radius:20px; margin-right:5px;}
+.High{background:#ff7675; color:white;} .Medium{background:#fdcb6e;} .Low{background:#81ecec;}
+.category{background:var(--border); font-size:11px; padding:3px 8px; border-radius:20px;}
+.t-actions button{background:none; border:none; cursor:pointer; font-size:16px; margin-left:8px;}
+.stats{display:flex; justify-content:space-between; margin-top:20px; font-size:13px; color:gray;}
+#themeBtn{background:var(--card); border:1px solid var(--border); padding:10px 14px; border-radius:10px; cursor:pointer;}

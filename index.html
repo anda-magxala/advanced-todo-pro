@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To-Do Pro</title><link rel="stylesheet" href="style.css">
+<script>if(!localStorage.getItem('todo_current_user')){window.location.href="login.html";}</script>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div><h1>To-Do Pro</h1><div class="progress-wrap"><div class="progress-bar"><div id="progress"></div></div><span id="progressText">0% done</span></div></div>
+    <div style="display:flex;align-items:center;gap:10px"><span id="userName" style="font-size:13px"></span><button id="themeBtn">🌙</button><button id="logoutBtn" style="padding:8px 12px;border-radius:8px;border:1px solid var(--border);background:var(--card);cursor:pointer">Logout</button></div>
+  </header>
+  <div class="card">
+    <div class="form-grid">
+      <input id="title" type="text" placeholder="What needs to be done?">
+      <input id="desc" type="text" placeholder="Description (optional)">
+      <select id="category"><option>Personal</option><option>Work</option><option>Study</option><option>Relationship</option></select>
+      <select id="priority"><option>Low</option><option selected>Medium</option><option>High</option></select>
+      <input id="dueDate" type="date"><button id="addBtn">Add Task +</button>
+    </div>
+  </div>
+  <div class="controls">
+    <input id="search" type="text" placeholder="Search..."><select id="filterStatus"><option value="all">All</option><option value="active">Active</option><option value="completed">Completed</option></select><select id="filterCategory"><option value="all">All Categories</option><option>Personal</option><option>Work</option><option>Study</option><option>Relationship</option></select><select id="sortBy"><option value="newest">Newest</option><option value="dueDate">Due Date</option><option value="priority">Priority</option></select>
+  </div>
+  <ul id="todoList"></ul>
+  <div class="stats"><span id="total">0 total</span><span id="left">0 left</span><button id="clearBtn" style="border:none;background:none;color:gray;cursor:pointer">Clear Completed</button></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
